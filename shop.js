@@ -2,7 +2,7 @@
   {
     id:'ruby', sku:'ML-RBY-01', name:'Ruby Saten Gecelik', color:'Bordo', category:'night', badge:'Öne çıkan',
     price:1190, oldPrice:1490, rating:4.9, reviewCount:42, stock:4, position:'22%', sizes:['S','M','L','XL'],
-    description:'Siyah Fransız dantel yakalı, ayarlanabilir ince askılı ve akışkan kesimli bordo saten gecelik. Cilde ipeksi dokunuş sunar.',
+    description:'Siyah Fransız dantel yakalı, derin V kesimli ve teninde akıp giden tutkulu kırmızı saten gecelik.',
     fabric:'%95 İpek Dokulu Saten, %5 Elastan · Yumuşak dantel yaka',
     fitNote:'Manken 174 cm / S beden giymektedir. Tam kalıptır.',
     gallery:[{label:'Genel Görünüm', pos:'34%'},{label:'Yaka & Dantel', pos:'18%'},{label:'Kesim Detayı', pos:'62%'}],
@@ -14,7 +14,7 @@
   {
     id:'body', sku:'ML-ECL-02', name:'Éclipse Dantelli Body', color:'Siyah', category:'fantasy', badge:'Fantezi',
     price:890, oldPrice:1120, rating:4.8, reviewCount:37, stock:3, position:'15%', sizes:['75','80','85','90'],
-    description:'Destekli dantel kupları, bele oturan transparan tül paneli ve çıtçıtlı alt kapamasıyla cesur siyah fantezi body.',
+    description:'Vücut hatlarını vurgulayan transparan tül paneli, dantel kupları ve çıtçıtlı alt kapamasıyla iddialı siyah fantezi body.',
     fabric:'%88 Poliamid Fransız Danteli, %12 Elastan · Pamuklu ağ',
     fitNote:'Esnek dantel yapısı sayesinde bedeni zarifçe sarar.',
     gallery:[{label:'Ön Silüet', pos:'38%'},{label:'Dantel Kup', pos:'22%'},{label:'Bel Detayı', pos:'60%'}],
@@ -103,7 +103,7 @@ const megaConfigs = {
       {id:'ruby', label:'Saten Gecelik'},
       {id:'flora', label:'Dantel Bralet'}
     ],
-    promo:{img:'hero', title:'Geceye Dokunan', subtitle:'Fantezi & Dantel', cta:'ÜRÜNLERİ İNCELE', category:'fantasy'}
+    promo:{img:'ruby', title:'Kırmızı Tutku', subtitle:'Saten & Fransız Danteli', cta:'KOLEKSİYONU İNCELE', category:'night'}
   },
   fantasy: {
     heading:'Fantezi Giyim',
