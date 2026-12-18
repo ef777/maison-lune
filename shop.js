@@ -1,11 +1,83 @@
 ﻿const products = [
-  {id:'ruby', name:'Ruby Saten Gecelik', color:'Bordo', category:'night', badge:'Öne çıkan', price:1190, position:'36%', sizes:['S','M','L','XL'], description:'Siyah dantel yakalı, ince askılı bordo saten gecelik.'},
-  {id:'body', name:'Éclipse Dantelli Body', color:'Siyah', category:'fantasy', badge:'Fantezi', price:890, position:'40%', sizes:['75','80','85','90'], description:'Dantelli kupları ve ince askıları olan siyah fantezi body.'},
-  {id:'ivory', name:'Perle Saten Sabahlık', color:'Ekru', category:'night', badge:'Gelin seçkisi', price:1490, position:'37%', sizes:['S/M','L/XL'], description:'Geniş kollu, kuşaklı ekru saten sabahlık.'},
-  {id:'flora', name:'Flora Dantel Bralet', color:'Siyah', category:'intimates', badge:'Dantel', price:590, position:'52%', sizes:['XS','S','M','L'], description:'Üçgen kuplu ve ince askılı, çiçek desenli siyah dantel bralet.'},
-  {id:'midnight', name:'Minuit Uzun Saten Gecelik', color:'Siyah', category:'night', badge:'Yeni', price:1390, position:'31%', sizes:['S','M','L','XL'], description:'Dantel yakalı, uzun siyah saten gecelik.'},
-  {id:'hero', name:'Velours Dantelli Mini Gecelik', color:'Siyah', category:'fantasy', badge:'Çok satan', price:990, position:'34%', sizes:['S','M','L'], description:'İnce askılı ve V yakalı, dantel detaylı mini gecelik.'},
-  {id:'noir', name:'Noir İnce Askılı Gecelik', color:'Siyah', category:'night', badge:'Saten', price:790, position:'48%', sizes:['S','M','L','XL'], description:'Dantel kuplu, ince askılı siyah saten gecelik.'}
+  {
+    id:'ruby', sku:'ML-RBY-01', name:'Ruby Saten Gecelik', color:'Bordo', category:'night', badge:'Öne çıkan',
+    price:1190, oldPrice:1490, rating:4.9, reviewCount:42, stock:4, position:'36%', sizes:['S','M','L','XL'],
+    description:'Siyah Fransız dantel yakalı, ayarlanabilir ince askılı ve akışkan kesimli bordo saten gecelik. Cilde ipeksi dokunuş sunar.',
+    fabric:'%95 İpek Dokulu Saten, %5 Elastan · Yumuşak dantel yaka',
+    fitNote:'Manken 174 cm / S beden giymektedir. Tam kalıptır.',
+    gallery:[{label:'Genel Görünüm', pos:'34%'},{label:'Yaka & Dantel', pos:'18%'},{label:'Kesim Detayı', pos:'62%'}],
+    reviews:[
+      {author:'Selin K.', rating:5, text:'Bordo tonu fotoğraflardakinden bile güzel, sateni çok akışkan ve yumuşak. Gizli paketleme özenliydi.'},
+      {author:'Derya M.', rating:5, text:'Kalıbı tam oldu, askıları ayarlanabildiği için çok rahat oturdu.'}
+    ]
+  },
+  {
+    id:'body', sku:'ML-ECL-02', name:'Éclipse Dantelli Body', color:'Siyah', category:'fantasy', badge:'Fantezi',
+    price:890, oldPrice:1120, rating:4.8, reviewCount:37, stock:3, position:'40%', sizes:['75','80','85','90'],
+    description:'Destekli dantel kupları, bele oturan transparan tül paneli ve çıtçıtlı alt kapamasıyla cesur siyah fantezi body.',
+    fabric:'%88 Poliamid Fransız Danteli, %12 Elastan · Pamuklu ağ',
+    fitNote:'Esnek dantel yapısı sayesinde bedeni zarifçe sarar.',
+    gallery:[{label:'Ön Silüet', pos:'38%'},{label:'Dantel Kup', pos:'22%'},{label:'Bel Detayı', pos:'60%'}],
+    reviews:[
+      {author:'Ece T.', rating:5, text:'Danteli kesinlikle batmıyor, duruşu çok şık ve iddialı.'},
+      {author:'Buse A.', rating:5, text:'80 beden aldım tam oturdu, kargoda dış pakette hiçbir şey yazmıyordu.'}
+    ]
+  },
+  {
+    id:'ivory', sku:'ML-PRL-03', name:'Perle Saten Sabahlık', color:'Ekru', category:'night', badge:'Gelin seçkisi',
+    price:1490, oldPrice:1790, rating:5.0, reviewCount:29, stock:5, position:'37%', sizes:['S/M','L/XL'],
+    description:'Geniş dökümlü kolları, çıkarılabilir bel kuşağı ve sedefli ekru parlaklığıyla gelin hazırlıkları ve özel sabahlar için tasarlandı.',
+    fabric:'%96 Parlak Saten, %4 Elastan · İç bağcıklı kuşak',
+    fitNote:'Rahat ve dökümlü kalıptır, kendi beden aralığınızı seçebilirsiniz.',
+    gallery:[{label:'Tam Boy', pos:'36%'},{label:'Kol & Kuşak', pos:'52%'},{label:'Saten Doku', pos:'20%'}],
+    reviews:[
+      {author:'Merve Y.', rating:5, text:'Düğün sabahı çekimi için aldım, ışığı çok zarif yansıtıyor.'}
+    ]
+  },
+  {
+    id:'flora', sku:'ML-FLR-04', name:'Flora Dantel Bralet', color:'Siyah', category:'intimates', badge:'Dantel',
+    price:590, oldPrice:740, rating:4.8, reviewCount:51, stock:7, position:'52%', sizes:['XS','S','M','L'],
+    description:'Balensiz üçgen kuplu, ayarlanabilir ince askılı ve çiçek desenli yumuşak siyah dantel bralet.',
+    fabric:'%90 Yumuşak Çiçek Danteli, %10 Elastan',
+    fitNote:'Gün boyu konfor sağlayan balensiz ve hafif tasarım.',
+    gallery:[{label:'Genel Duruş', pos:'48%'},{label:'Çiçek Dantel', pos:'32%'},{label:'Askı Detayı', pos:'64%'}],
+    reviews:[
+      {author:'Zeynep Ö.', rating:5, text:'Hem günlük hem özel kullanım için harika, çok hafif.'}
+    ]
+  },
+  {
+    id:'midnight', sku:'ML-MNT-05', name:'Minuit Uzun Saten Gecelik', color:'Siyah', category:'night', badge:'Yeni',
+    price:1390, oldPrice:1650, rating:4.9, reviewCount:24, stock:4, position:'31%', sizes:['S','M','L','XL'],
+    description:'Zarif dantel yaka işlemeli, sırt dekolteli ve bileğe uzanan dökümlü siyah saten gece elbisesi.',
+    fabric:'%95 İpek Dokulu Saten, %5 Elastan',
+    fitNote:'Vücut hatlarını nazikçe takip eden akışkan kesim.',
+    gallery:[{label:'Uzun Silüet', pos:'30%'},{label:'Yaka İşleme', pos:'16%'},{label:'Etek Dökümü', pos:'64%'}],
+    reviews:[
+      {author:'İrem B.', rating:5, text:'Kumaşının dökümü gerçekten çok kaliteli, zamansız bir parça.'}
+    ]
+  },
+  {
+    id:'hero', sku:'ML-VLR-06', name:'Velours Dantelli Mini Gecelik', color:'Siyah', category:'fantasy', badge:'Çok satan',
+    price:990, oldPrice:1250, rating:4.9, reviewCount:63, stock:2, position:'34%', sizes:['S','M','L'],
+    description:'Derin V yakalı, ince askılı ve göğüs altı dantel geçişli siyah mini saten gecelik.',
+    fabric:'%92 Mat Saten, %8 Esnek Dantel',
+    fitNote:'Mini boy kesim, ayarlanabilir askılar.',
+    gallery:[{label:'Ön Görünüm', pos:'34%'},{label:'V Yaka Dantel', pos:'18%'},{label:'Mini Kesim', pos:'58%'}],
+    reviews:[
+      {author:'Ceren S.', rating:5, text:'Çok satan olmasının hakkını veriyor, bayıldım!'}
+    ]
+  },
+  {
+    id:'noir', sku:'ML-NIR-07', name:'Noir İnce Askılı Gecelik', color:'Siyah', category:'night', badge:'Saten',
+    price:790, oldPrice:990, rating:4.7, reviewCount:31, stock:6, position:'48%', sizes:['S','M','L','XL'],
+    description:'Dantel kuplu, hafif parlak dokulu ve zamansız kesimli siyah saten gecelik.',
+    fabric:'%95 Saten, %5 Elastan',
+    fitNote:'Rahat kalıp, kendi bedeninizi tercih edebilirsiniz.',
+    gallery:[{label:'Genel Görünüm', pos:'46%'},{label:'Kup Detayı', pos:'26%'},{label:'Saten Parlaklık', pos:'66%'}],
+    reviews:[
+      {author:'Aslı N.', rating:5, text:'Fiyatına göre kalitesi şaşırtıcı derecede iyi.'}
+    ]
+  }
 ];
 
 const categories = {
@@ -20,7 +92,7 @@ const megaConfigs = {
     heading:'Kadınlar İçin',
     links:[
       {label:'Jartiyer & Body', category:'fantasy', meta:'2'},
-      {label:'Fantezi Elbise', product:'hero', meta:'Yeni'},
+      {label:'Fantezi Elbise', product:'hero', meta:'Çok satan'},
       {label:'Saten Gecelik', category:'night', meta:'4'},
       {label:'Bralet & Sütyen', category:'intimates', meta:'1'},
       {label:'Gelin Sabahlığı', product:'ivory', meta:'Ekru'},
@@ -31,13 +103,7 @@ const megaConfigs = {
       {id:'ruby', label:'Saten Gecelik'},
       {id:'flora', label:'Dantel Bralet'}
     ],
-    promo:{
-      img:'hero',
-      title:'Geceye Dokunan',
-      subtitle:'Fantezi & Dantel',
-      cta:'ÜRÜNLERİ İNCELE',
-      category:'fantasy'
-    }
+    promo:{img:'hero', title:'Geceye Dokunan', subtitle:'Fantezi & Dantel', cta:'ÜRÜNLERİ İNCELE', category:'fantasy'}
   },
   fantasy: {
     heading:'Fantezi Giyim',
@@ -53,13 +119,7 @@ const megaConfigs = {
       {id:'hero', label:'Mini Gecelik'},
       {id:'noir', label:'Siyah Saten'}
     ],
-    promo:{
-      img:'body',
-      title:'Cesur Silüetler',
-      subtitle:'Dantel & Transparan',
-      cta:'FANTEZİYİ KEŞFET',
-      category:'fantasy'
-    }
+    promo:{img:'body', title:'Cesur Silüetler', subtitle:'Dantel & Transparan', cta:'FANTEZİYİ KEŞFET', category:'fantasy'}
   },
   night: {
     heading:'Gecelik & Sabahlık',
@@ -75,13 +135,7 @@ const megaConfigs = {
       {id:'ivory', label:'Gelin Sabahlığı'},
       {id:'midnight', label:'Uzun Gecelik'}
     ],
-    promo:{
-      img:'ivory',
-      title:'İpeksi Zarafet',
-      subtitle:'Gelin & Sabahlık',
-      cta:'SERİYİ İNCELE',
-      category:'night'
-    }
+    promo:{img:'ivory', title:'İpeksi Zarafet', subtitle:'Gelin & Sabahlık', cta:'SERİYİ İNCELE', category:'night'}
   }
 };
 
@@ -108,6 +162,7 @@ const COUPON_RATE = 0.15;
 const icon = name => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+paths[name]+'</svg>';
 const money = new Intl.NumberFormat('tr-TR',{style:'currency',currency:'TRY',maximumFractionDigits:0});
 const get = id => products.find(product => product.id === id);
+const discountPct = p => p.oldPrice ? Math.round((1 - p.price / p.oldPrice) * 100) : 0;
 
 const read = key => {
   try {
@@ -133,6 +188,7 @@ let megaCloseTimer;
 let currentSlide = 0;
 let slideTimer;
 let statusTimer;
+let pdpQty = 1;
 
 const masthead = document.querySelector('#masthead');
 const megaMenu = document.querySelector('#mega-menu');
@@ -141,6 +197,9 @@ const megaHeading = document.querySelector('#mega-heading');
 const megaList = document.querySelector('#mega-list');
 const megaVisuals = document.querySelector('#mega-visuals');
 const megaPromo = document.querySelector('#mega-promo');
+const productModal = document.querySelector('#product-modal');
+const pdpBreadcrumb = document.querySelector('#pdp-breadcrumb');
+const pdpShell = document.querySelector('#pdp-shell');
 const mobileDrawer = document.querySelector('#mobile-drawer');
 const mobileMenuBtn = document.querySelector('#mobile-menu-open');
 const slides = Array.from(document.querySelectorAll('.slide'));
@@ -156,7 +215,7 @@ const status = document.querySelector('#status');
 
 const picture = (product, cssClass = '') => '<img class="'+cssClass+'" style="--photo-position:'+product.position+'" src="assets/'+product.id+'.webp" alt="'+product.name+'" loading="lazy">';
 const productButton = (product,label) => '<button type="button" class="product-name" data-product="'+product.id+'">'+label+'</button>';
-const favoriteButton = product => '<button type="button" class="icon-button favorite" data-favorite="'+product.id+'" aria-label="'+product.name+' favorisi" aria-pressed="'+favorites.includes(product.id)+'">'+icon('heart')+'</button>';
+const favoriteButton = (product, extraClass = '') => '<button type="button" class="icon-button favorite '+extraClass+'" data-favorite="'+product.id+'" aria-label="'+product.name+' favorisi" aria-pressed="'+favorites.includes(product.id)+'">'+icon('heart')+'</button>';
 const cartCount = () => cart.reduce((total,line) => total + line.qty,0);
 const fold = value => value.toLocaleLowerCase('tr-TR').normalize('NFD').replace(/\p{Diacritic}/gu,'').replace(/ı/g,'i');
 
@@ -169,7 +228,7 @@ function goToSlide(index) {
 function startSlider() {
   clearInterval(slideTimer);
   slideTimer = setInterval(() => {
-    if (!activeMega && !panel.open && !mobileDrawer.open) goToSlide(currentSlide + 1);
+    if (!activeMega && !panel.open && !mobileDrawer.open && !productModal.open) goToSlide(currentSlide + 1);
   }, 6000);
 }
 heroSlider.addEventListener('mouseenter', () => clearInterval(slideTimer));
@@ -178,7 +237,7 @@ document.querySelector('#slider-prev').addEventListener('click', () => { goToSli
 document.querySelector('#slider-next').addEventListener('click', () => { goToSlide(currentSlide + 1); startSlider(); });
 dots.forEach(dot => dot.addEventListener('click', () => { goToSlide(Number(dot.dataset.goto)); startSlider(); }));
 
-/* Mega-Menu (Hover + Click) */
+/* Mega-Menu */
 function openMega(key) {
   clearTimeout(megaCloseTimer);
   const config = megaConfigs[key] || megaConfigs.women;
@@ -233,11 +292,154 @@ document.querySelectorAll('[data-mega-trigger]').forEach(trigger => {
   });
 });
 masthead.addEventListener('mouseleave', () => {
-  if (window.innerWidth > 1024 && activeMega) {
-    megaCloseTimer = setTimeout(closeMega, 180);
-  }
+  if (window.innerWidth > 1024 && activeMega) megaCloseTimer = setTimeout(closeMega, 180);
 });
 masthead.addEventListener('mouseenter', () => clearTimeout(megaCloseTimer));
+
+/* Full-Screen Luxury Product Detail View (PDP) */
+function openProductDetail(id) {
+  const product = get(id);
+  if (!product) return;
+  closeMega();
+  if (panel.open) panel.close();
+  if (mobileDrawer.open) mobileDrawer.close();
+  pdpQty = 1;
+
+  const pct = discountPct(product);
+  const installment = Math.ceil(product.price / 3);
+  const colorMap = {Siyah:'swatch-black', Bordo:'swatch-ruby', Ekru:'swatch-ivory'};
+  const colorVariants = [
+    {color:'Bordo', id:'ruby'},
+    {color:'Siyah', id:'midnight'},
+    {color:'Ekru', id:'ivory'}
+  ];
+  const related = products.filter(p => p.id !== product.id).slice(0, 4);
+
+  pdpBreadcrumb.innerHTML =
+    '<button type="button" data-pdp-jump="all">Ana Sayfa</button><span>/</span>'+
+    '<button type="button" data-pdp-jump="'+product.category+'">'+categories[product.category]+'</button><span>/</span>'+
+    '<strong>'+product.name+'</strong>';
+
+  pdpShell.innerHTML =
+    '<div class="pdp-grid">'+
+      '<div class="pdp-gallery">'+
+        '<div class="pdp-stage">'+
+          '<img id="pdp-main-img" src="assets/'+product.id+'.webp" alt="'+product.name+'" style="--pdp-pos:'+product.gallery[0].pos+'">'+
+          '<div class="badge-stack">'+
+            (product.badge ? '<span class="product-badge">'+product.badge+'</span>' : '')+
+            (pct ? '<span class="product-badge product-discount">%'+pct+' İndirim</span>' : '')+
+          '</div>'+
+          favoriteButton(product)+
+        '</div>'+
+        '<div class="pdp-thumbs" role="group" aria-label="Ürün açıları">'+
+          product.gallery.map((g, i) =>
+            '<button type="button" class="pdp-thumb '+(i === 0 ? 'is-active' : '')+'" data-pdp-view="'+g.pos+'">'+
+              '<img src="assets/'+product.id+'.webp" alt="'+product.name+' - '+g.label+'" style="object-position:center '+g.pos+'">'+
+              '<span>'+g.label+'</span>'+
+            '</button>'
+          ).join('')+
+        '</div>'+
+      '</div>'+
+
+      '<div class="pdp-info">'+
+        '<div class="pdp-meta-top">'+
+          '<span class="pdp-rating"><span class="stars">★★★★★</span> '+product.rating.toFixed(1)+' ('+product.reviewCount+' değerlendirme)</span>'+
+          '<span class="pdp-sku">KOD: '+product.sku+'</span>'+
+        '</div>'+
+        '<h1 id="pdp-title" class="pdp-title">'+product.name+'</h1>'+
+        '<div class="pdp-price-box">'+
+          '<strong class="pdp-price">'+money.format(product.price)+'</strong>'+
+          (product.oldPrice ? '<span class="pdp-old-price">'+money.format(product.oldPrice)+'</span>' : '')+
+          (pct ? '<span class="pdp-save-pill">%'+pct+' tasarruf</span>' : '')+
+        '</div>'+
+        '<p class="pdp-installment">3 × '+money.format(installment)+' vade farksız taksit · Sepette <b>LUNE15</b> ile ekstra %15 indirim</p>'+
+        '<p class="pdp-desc">'+product.description+'</p>'+
+
+        '<div class="pdp-block">'+
+          '<div class="pdp-label">Renk Seçeneği <span>'+product.color+'</span></div>'+
+          '<div class="pdp-colors">'+
+            colorVariants.map(v => {
+              const active = v.color === product.color;
+              return '<button type="button" class="pdp-color-btn '+(active ? 'is-active' : '')+'" data-product="'+(active ? product.id : v.id)+'">'+
+                '<i class="swatch '+colorMap[v.color]+'"></i>'+v.color+'</button>';
+            }).join('')+
+          '</div>'+
+        '</div>'+
+
+        '<form class="pdp-form" data-pdp-add="'+product.id+'">'+
+          '<div class="pdp-block">'+
+            '<div class="pdp-label">Beden Seçimi <span class="pdp-stock">Stokta · Son '+product.stock+' adet</span></div>'+
+            '<div class="sizes">'+
+              product.sizes.map((size, i) =>
+                '<label><input type="radio" name="size" value="'+size+'" '+(i === 0 ? 'checked' : '')+' required><span>'+size+'</span></label>'
+              ).join('')+
+            '</div>'+
+          '</div>'+
+
+          '<div class="pdp-purchase-row">'+
+            '<div class="pdp-qty" aria-label="Adet seçimi">'+
+              '<button type="button" data-pdp-qty="-1" aria-label="Adedi azalt">−</button>'+
+              '<span id="pdp-qty-val">1</span>'+
+              '<button type="button" data-pdp-qty="1" aria-label="Adedi artır">+</button>'+
+            '</div>'+
+            '<button type="submit" class="button button-rose">SEPETE EKLE · '+money.format(product.price)+'</button>'+
+            favoriteButton(product, 'pdp-fav-btn')+
+          '</div>'+
+          '<button type="button" class="button button-outline pdp-secondary-cta" data-pdp-buy="'+product.id+'">HEMEN AL (DEMO SİPARİŞ)</button>'+
+        '</form>'+
+
+        '<div class="pdp-guarantees">'+
+          '<div><strong>%100 Gizli Paket</strong><span>Markasız dış kutu</span></div>'+
+          '<div><strong>Aynı Gün Kargo</strong><span>16:00’ya kadar</span></div>'+
+          '<div><strong>Güvenli Değişim</strong><span>Koşulsuz destek</span></div>'+
+        '</div>'+
+
+        '<div class="pdp-accordions">'+
+          '<details open><summary>Ürün Özellikleri &amp; Kumaş</summary><div class="pdp-acc-body">'+
+            '<ul><li><strong>Kumaş:</strong> '+product.fabric+'</li><li><strong>Kalıp:</strong> '+product.fitNote+'</li><li><strong>Kategori:</strong> '+categories[product.category]+'</li></ul>'+
+          '</div></details>'+
+          '<details><summary>Beden Rehberi</summary><div class="pdp-acc-body">'+
+            '<table class="size-table"><thead><tr><th>Beden</th><th>Göğüs (cm)</th><th>Bel (cm)</th><th>Kalça (cm)</th></tr></thead>'+
+            '<tbody><tr><td>XS / 75</td><td>80–84</td><td>60–64</td><td>86–90</td></tr>'+
+            '<tr><td>S / 80</td><td>85–89</td><td>65–69</td><td>91–95</td></tr>'+
+            '<tr><td>M / 85</td><td>90–94</td><td>70–74</td><td>96–100</td></tr>'+
+            '<tr><td>L–XL / 90</td><td>95–104</td><td>75–84</td><td>101–110</td></tr></tbody></table>'+
+          '</div></details>'+
+          '<details><summary>Bakım &amp; Gizli Paketleme</summary><div class="pdp-acc-body">'+
+            '<p>30°C’de elde veya hassas programda ters çevirerek yıkayınız. Tüm siparişler dışarıdan içeriği kesinlikle belli olmayan sade kutularda gönderilir; kargo etiketinde yalnızca “Tekstil Ürünü” ibaresi yer alır.</p>'+
+          '</div></details>'+
+          '<details><summary>Müşteri Değerlendirmeleri ('+product.reviewCount+')</summary><div class="pdp-acc-body">'+
+            product.reviews.map(r =>
+              '<div class="pdp-review"><div class="pdp-review-top"><strong>'+r.author+'</strong><span class="stars">★★★★★</span></div><p>'+r.text+'</p></div>'
+            ).join('')+
+          '</div></details>'+
+        '</div>'+
+      '</div>'+
+    '</div>'+
+
+    '<div class="pdp-related">'+
+      '<h3>Kombinini tamamla</h3>'+
+      '<div class="pdp-related-grid">'+
+        related.map(item =>
+          '<button type="button" class="pdp-related-card" data-product="'+item.id+'">'+
+            picture(item)+
+            '<div><strong>'+item.name+'</strong><span>'+money.format(item.price)+'</span></div>'+
+          '</button>'
+        ).join('')+
+      '</div>'+
+    '</div>';
+
+  if (!productModal.open) productModal.showModal();
+  productModal.scrollTop = 0;
+  try { history.replaceState(null, '', '#urun/' + product.id); } catch {}
+}
+
+function closeProductDetail() {
+  if (productModal.open) productModal.close();
+  if (location.hash.startsWith('#urun/')) {
+    try { history.replaceState(null, '', '#top'); } catch {}
+  }
+}
 
 /* Counts & Mobile Cards */
 function updateCounts() {
@@ -294,26 +496,35 @@ function renderCatalog() {
     queryBar.innerHTML = parts.join('');
   }
 
-  grid.innerHTML = matches.map((product, idx) =>
-    '<article class="product" style="animation-delay:'+(idx*35)+'ms">'+
+  grid.innerHTML = matches.map((product, idx) => {
+    const pct = discountPct(product);
+    return '<article class="product" style="animation-delay:'+(idx*35)+'ms">'+
       '<div class="product-stage">'+
-        '<button type="button" class="product-media" data-product="'+product.id+'" aria-label="'+product.name+' ayrıntıları">'+picture(product)+'</button>'+
-        (product.badge ? '<span class="product-badge">'+product.badge+'</span>' : '')+
+        '<button type="button" class="product-media" data-product="'+product.id+'" aria-label="'+product.name+' detayını aç">'+picture(product)+'</button>'+
+        '<div class="badge-stack">'+
+          (product.badge ? '<span class="product-badge">'+product.badge+'</span>' : '')+
+          (pct ? '<span class="product-badge product-discount">-%'+pct+'</span>' : '')+
+        '</div>'+
         favoriteButton(product)+
         '<div class="quick-add" aria-label="Hızlı beden ekle">'+
-          '<span class="quick-add-label">Hızlı ekle</span>'+
+          '<div class="quick-add-top"><span class="quick-add-label">Hızlı ekle</span><button type="button" class="quick-detail-btn" data-product="'+product.id+'">Detay →</button></div>'+
           '<div class="quick-sizes">'+product.sizes.map(size =>
             '<button type="button" data-quick-add="'+product.id+'" data-size="'+size+'">'+size+'</button>'
           ).join('')+'</div>'+
         '</div>'+
       '</div>'+
       '<div class="product-meta">'+
-        '<h3>'+productButton(product,product.name)+'</h3>'+
-        '<strong class="price">'+money.format(product.price)+'</strong>'+
-        '<p>'+product.color+' · '+categories[product.category]+'</p>'+
+        '<div class="product-rating-row"><span>'+product.color+' · '+categories[product.category]+'</span><span class="stars">★ '+product.rating.toFixed(1)+'</span></div>'+
+        '<div class="product-title-row">'+
+          '<h3>'+productButton(product,product.name)+'</h3>'+
+          '<div class="price-group">'+
+            (product.oldPrice ? '<span class="old-price">'+money.format(product.oldPrice)+'</span>' : '')+
+            '<strong class="price">'+money.format(product.price)+'</strong>'+
+          '</div>'+
+        '</div>'+
       '</div>'+
-    '</article>'
-  ).join('') || '<p class="empty">Bu filtrelere uygun ürün bulunamadı. Filtreleri temizleyip tekrar deneyebilirsin.</p>';
+    '</article>';
+  }).join('') || '<p class="empty">Bu filtrelere uygun ürün bulunamadı. Filtreleri temizleyip tekrar deneyebilirsin.</p>';
 }
 
 function updateHeaderBadges() {
@@ -327,23 +538,26 @@ function updateHeaderBadges() {
   favBtn.setAttribute('aria-label','Favoriler, '+favorites.length+' ürün');
 }
 
-function addToCart(id, size, openDrawer = true) {
+function addToCart(id, size, openDrawer = true, qty = 1) {
   const product = get(id);
   if (!product) return;
   const existing = cart.find(line => line.id === id && line.size === size);
-  if (existing) existing.qty += 1;
-  else cart.push({id, size, qty:1});
+  if (existing) existing.qty += qty;
+  else cart.push({id, size, qty});
   persist('cart', cart);
   updateHeaderBadges();
   announce(product.name+' ('+size+') sepete eklendi');
-  if (openDrawer) show('cart');
+  if (openDrawer) {
+    closeProductDetail();
+    show('cart');
+  }
 }
 
 function announce(message) {
   status.textContent = message;
   status.classList.add('visible');
   clearTimeout(statusTimer);
-  statusTimer = setTimeout(() => status.classList.remove('visible'), 2500);
+  statusTimer = setTimeout(() => status.classList.remove('visible'), 2600);
 }
 
 const sources = [
@@ -370,8 +584,9 @@ function renderLiveSearch(term) {
     ).join('') || '<p class="panel-note">Sonuç bulunamadı. “Saten”, “body” veya “bordo” deneyebilirsin.</p>');
 }
 
-function show(type, product) {
+function show(type) {
   closeMega();
+  if (productModal.open) closeProductDetail();
   const wasOpen = panel.open;
   currentPanel = type;
   const titles = {
@@ -382,36 +597,9 @@ function show(type, product) {
     sources:'Görsel kaynakları',
     checkout:'Demo sipariş özeti'
   };
-  panelTitle.textContent = product ? product.name : titles[type];
+  panelTitle.textContent = titles[type];
 
-  if (type === 'product') {
-    const related = products.filter(item => item.id !== product.id).slice(0, 2);
-    panelContents.innerHTML =
-      picture(product,'detail-photo')+
-      '<div class="detail-head">'+
-        '<strong class="price detail-price">'+money.format(product.price)+'</strong>'+
-        favoriteButton(product)+
-      '</div>'+
-      '<p class="detail-tags">'+product.color+' · '+categories[product.category]+'</p>'+
-      '<p class="detail-copy">'+product.description+'</p>'+
-      '<div class="detail-perks"><span>%100 Gizli Paketleme</span><span>Aynı Gün Kargo</span></div>'+
-      '<form class="detail-form" data-add="'+product.id+'">'+
-        '<fieldset><legend>Beden seç</legend>'+
-        '<div class="sizes">'+product.sizes.map((size, i) =>
-          '<label><input type="radio" name="size" value="'+size+'" '+(i === 0 ? 'checked' : '')+' required><span>'+size+'</span></label>'
-        ).join('')+'</div></fieldset>'+
-        '<button class="button button-rose">Sepete ekle · '+money.format(product.price)+'</button>'+
-      '</form>'+
-      '<details class="size-guide"><summary>Beden rehberi</summary>'+
-        '<table><thead><tr><th>Beden</th><th>Göğüs (cm)</th><th>Bel (cm)</th></tr></thead>'+
-        '<tbody><tr><td>XS / 75</td><td>80–84</td><td>60–64</td></tr><tr><td>S / 80</td><td>85–89</td><td>65–69</td></tr><tr><td>M / 85</td><td>90–94</td><td>70–74</td></tr><tr><td>L–XL / 90</td><td>95–104</td><td>75–84</td></tr></tbody></table>'+
-      '</details>'+
-      '<div class="related-block"><h3>Bunları da beğenebilirsin</h3><div class="related-grid">'+
-        related.map(item =>
-          '<button type="button" class="related-card" data-product="'+item.id+'">'+picture(item)+'<div><strong>'+item.name+'</strong><span>'+money.format(item.price)+'</span></div></button>'
-        ).join('')+
-      '</div></div>';
-  } else if (type === 'campaigns') {
+  if (type === 'campaigns') {
     panelContents.innerHTML =
       '<div class="campaign-card">'+
         '<span>HOŞ GELDİN FIRSATI</span>'+
@@ -500,6 +688,11 @@ function jumpToCatalog(nextCategory, nextColor = 'all') {
 
 /* Global Clicks */
 document.addEventListener('click', event => {
+  if (event.target === productModal) {
+    const box = productModal.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) closeProductDetail();
+    return;
+  }
   if (event.target === panel) {
     const box = panel.getBoundingClientRect();
     if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) panel.close();
@@ -510,14 +703,34 @@ document.addEventListener('click', event => {
     if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) mobileDrawer.close();
     return;
   }
-  if (event.target === megaBackdrop) {
-    closeMega();
-    return;
-  }
+  if (event.target === megaBackdrop) { closeMega(); return; }
 
   const control = event.target.closest('button,a[data-category],a[data-color-jump]');
   if (!control) return;
   const data = control.dataset;
+
+  if ('closePdp' in data) { closeProductDetail(); return; }
+  if ('pdpJump' in data) { closeProductDetail(); jumpToCatalog(data.pdpJump, 'all'); return; }
+  if ('pdpView' in data) {
+    const img = document.querySelector('#pdp-main-img');
+    if (img) img.style.setProperty('--pdp-pos', data.pdpView);
+    document.querySelectorAll('.pdp-thumb').forEach(btn => btn.classList.toggle('is-active', btn === control));
+    return;
+  }
+  if ('pdpQty' in data) {
+    pdpQty = Math.max(1, Math.min(9, pdpQty + Number(data.pdpQty)));
+    const val = document.querySelector('#pdp-qty-val');
+    if (val) val.textContent = String(pdpQty);
+    return;
+  }
+  if ('pdpBuy' in data) {
+    const form = pdpShell.querySelector('.pdp-form');
+    const size = form ? new FormData(form).get('size') : get(data.pdpBuy)?.sizes[0];
+    addToCart(data.pdpBuy, size, false, pdpQty);
+    closeProductDetail();
+    show('checkout');
+    return;
+  }
 
   if ('megaTrigger' in data) {
     if (activeMega === data.megaTrigger) closeMega();
@@ -526,7 +739,7 @@ document.addEventListener('click', event => {
   }
   if ('megaCategory' in data) { closeMega(); jumpToCatalog(data.megaCategory, 'all'); return; }
   if ('megaColor' in data) { closeMega(); jumpToCatalog('all', data.megaColor); return; }
-  if ('megaProduct' in data) { closeMega(); show('product', get(data.megaProduct)); return; }
+  if ('megaProduct' in data) { closeMega(); openProductDetail(data.megaProduct); return; }
 
   if (control.id === 'mobile-menu-open') {
     mobileDrawer.showModal();
@@ -537,7 +750,7 @@ document.addEventListener('click', event => {
   if ('mobileCat' in data) { mobileDrawer.close(); jumpToCatalog(data.mobileCat, 'all'); return; }
   if ('mobileColor' in data) { mobileDrawer.close(); jumpToCatalog('all', data.mobileColor); return; }
   if ('mobileOpen' in data) { mobileDrawer.close(); show(data.mobileOpen); return; }
-  if ('mobileProduct' in data) { mobileDrawer.close(); show('product', get(data.mobileProduct)); return; }
+  if ('mobileProduct' in data) { mobileDrawer.close(); openProductDetail(data.mobileProduct); return; }
 
   if ('applyCoupon' in data) {
     couponApplied = true;
@@ -549,10 +762,10 @@ document.addEventListener('click', event => {
 
   if ('close' in data) panel.close();
   if ('open' in data) show(data.open);
-  if ('product' in data) show('product', get(data.product));
+  if ('product' in data) { openProductDetail(data.product); return; }
   if ('browse' in data) { panel.close(); catalog.scrollIntoView({behavior:'smooth'}); }
 
-  if ('quickAdd' in data) { addToCart(data.quickAdd, data.size, false); return; }
+  if ('quickAdd' in data) { addToCart(data.quickAdd, data.size, false, 1); return; }
   if ('colorJump' in data) {
     if (control.tagName === 'A') event.preventDefault();
     jumpToCatalog('all', data.colorJump);
@@ -615,9 +828,9 @@ document.addEventListener('submit', event => {
     if (mobileDrawer.open) mobileDrawer.close();
     catalog.scrollIntoView({behavior:'smooth'});
   }
-  if (form.matches('.detail-form')) {
+  if (form.matches('.pdp-form')) {
     event.preventDefault();
-    addToCart(form.dataset.add, fields.get('size'), true);
+    addToCart(form.dataset.pdpAdd, fields.get('size'), true, pdpQty);
   }
   if (form.matches('.coupon-form')) {
     event.preventDefault();
@@ -631,6 +844,13 @@ document.addEventListener('submit', event => {
       announce('Geçerli demo kupon kodu: LUNE15');
     }
   }
+  if (form.id === 'vip-form') {
+    event.preventDefault();
+    couponApplied = true;
+    localStorage.setItem('maison-lune-coupon', COUPON_CODE);
+    form.reset();
+    announce('VIP Kulübüne katıldın! LUNE15 (%15 indirim) tanımlandı.');
+  }
 });
 
 /* Init */
@@ -642,3 +862,9 @@ renderMobileCategoryCards();
 updateHeaderBadges();
 renderCatalog();
 startSlider();
+
+/* Open product if URL has #urun/<id> */
+if (location.hash.startsWith('#urun/')) {
+  const hashId = location.hash.replace('#urun/', '');
+  if (get(hashId)) openProductDetail(hashId);
+}
