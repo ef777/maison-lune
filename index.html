@@ -1,0 +1,374 @@
+﻿<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Maison Lune iç giyim, fantezi giyim, gecelik ve gelin seti koleksiyonu.">
+  <title>Maison Lune | İç Giyim &amp; Fantezi Koleksiyonu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <!-- Vibrant Crimson-Rose Top Announcement Bar -->
+  <div class="notice" role="region" aria-label="Kampanya duyurusu">
+    <span class="notice-heart" aria-hidden="true">♥</span>
+    <span>2.000 TL VE ÜZERİ ÜCRETSİZ KARGO · %100 GİZLİ PAKETLEME</span>
+    <span class="notice-heart" aria-hidden="true">♥</span>
+  </div>
+
+  <!-- Sticky White Masthead with Hover/Click Visual Mega-Menu -->
+  <header class="masthead" id="masthead">
+    <div class="masthead-bar wrap-wide">
+      <div class="header-left">
+        <button type="button" class="icon-button mobile-menu-trigger" id="mobile-menu-open" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobile-drawer">
+          <span data-icon="menu"></span>
+        </button>
+
+        <a href="#top" class="brand" aria-label="Maison Lune ana sayfa">
+          <span class="brand-main">maison<b>lune</b></span>
+          <span class="brand-sub">saten &amp; fantezi</span>
+        </a>
+      </div>
+
+      <nav class="top-nav" id="top-nav" aria-label="Ana kategoriler">
+        <button type="button" class="nav-trigger" data-mega-trigger="women" aria-expanded="false" aria-controls="mega-menu">
+          <span>KADINLAR İÇİN</span>
+          <span class="chevron" data-icon="chevron"></span>
+        </button>
+        <button type="button" class="nav-trigger" data-mega-trigger="fantasy" aria-expanded="false" aria-controls="mega-menu">
+          <span>FANTEZİ GİYİM</span>
+          <span class="chevron" data-icon="chevron"></span>
+        </button>
+        <button type="button" class="nav-trigger" data-mega-trigger="night" aria-expanded="false" aria-controls="mega-menu">
+          <span>GECELİK &amp; SABAHLIK</span>
+          <span class="chevron" data-icon="chevron"></span>
+        </button>
+        <a href="#koleksiyon" class="nav-link" data-category="all" data-scroll-catalog>BÜYÜK BEDEN</a>
+        <a href="#koleksiyon" class="nav-link" data-color-jump="Ekru" data-scroll-catalog>GELİN SETİ</a>
+        <a href="#koleksiyon" class="nav-link nav-link-accent" data-category="fantasy" data-scroll-catalog>ÖZEL SEÇKİ</a>
+      </nav>
+
+      <div class="tools">
+        <button type="button" class="icon-button" data-open="search" aria-label="Ürün ara"></button>
+        <button type="button" class="icon-button bell-button" data-open="campaigns" aria-label="Kampanyalar, 1 yeni fırsat">
+          <span data-icon="bell"></span>
+          <span class="badge-dot" aria-hidden="true">1</span>
+        </button>
+        <button type="button" class="icon-button header-favorite" data-open="favorites" aria-label="Favoriler"></button>
+        <button type="button" class="icon-button bag-button" data-open="cart" aria-label="Sepet"></button>
+      </div>
+    </div>
+
+    <!-- Full-Width Visual Mega-Menu (Reference Layout + Upgraded) -->
+    <div class="mega-menu" id="mega-menu" hidden>
+      <div class="mega-inner wrap-wide">
+        <div class="mega-links">
+          <p class="mega-heading" id="mega-heading">Kadınlar İçin</p>
+          <ul class="mega-list" id="mega-list"></ul>
+        </div>
+        <div class="mega-visuals" id="mega-visuals" aria-label="Kategori görselleri"></div>
+        <aside class="mega-promo" id="mega-promo" aria-label="Öne çıkan koleksiyon"></aside>
+      </div>
+    </div>
+  </header>
+  <div class="mega-backdrop" id="mega-backdrop" hidden></div>
+
+  <main id="top">
+    <!-- Full-Width Editorial Campaign Slider -->
+    <section class="hero-slider" id="hero-slider" aria-label="Öne çıkan kampanyalar">
+      <div class="slides" id="slides">
+        <!-- Slide 1: Rose-Crimson Editorial Split -->
+        <article class="slide slide-rose is-active" data-slide="0">
+          <div class="slide-bg-photo slide-bg-left">
+            <img src="assets/ruby.webp" alt="Bordo saten gecelik" fetchpriority="high">
+          </div>
+          <div class="slide-center">
+            <span class="slide-kicker">YENİ SEZON KOLEKSİYON</span>
+            <h1><span class="script-top">ötesinde</span>Sen</h1>
+            <p>Bordo saten gecelikler, ince Fransız dantelleri ve geceye özel cesur silüetler.</p>
+            <div class="slide-actions">
+              <a href="#koleksiyon" class="button button-white" data-category="all" data-scroll-catalog>KOLEKSİYONU KEŞFET</a>
+              <button type="button" class="button button-glass" data-product="ruby">Ruby Geceliği İncele</button>
+            </div>
+          </div>
+          <div class="slide-bg-photo slide-bg-right">
+            <img src="assets/noir.webp" alt="Siyah saten dantel gecelik" fetchpriority="high">
+          </div>
+        </article>
+
+        <!-- Slide 2: Fantasy & Lace -->
+        <article class="slide slide-noir" data-slide="1">
+          <div class="slide-bg-photo slide-bg-left">
+            <img src="assets/body.webp" alt="Siyah dantelli fantezi body" loading="lazy">
+          </div>
+          <div class="slide-center">
+            <span class="slide-kicker">GECEYE DOKUNAN DANTEL</span>
+            <h2><span class="script-top">cesur</span>Fantezi</h2>
+            <p>Dantel detaylı body’ler ve ince askılı mini geceliklerle unutulmaz bir görünüm.</p>
+            <div class="slide-actions">
+              <a href="#koleksiyon" class="button button-rose" data-category="fantasy" data-scroll-catalog>FANTEZİ SEÇKİSİ</a>
+              <button type="button" class="button button-glass" data-product="body">Éclipse Body’yi İncele</button>
+            </div>
+          </div>
+          <div class="slide-bg-photo slide-bg-right">
+            <img src="assets/hero.webp" alt="Dantelli siyah mini gecelik" loading="lazy">
+          </div>
+        </article>
+
+        <!-- Slide 3: Bridal & Ivory Satin -->
+        <article class="slide slide-ivory" data-slide="2">
+          <div class="slide-bg-photo slide-bg-left">
+            <img src="assets/ivory.webp" alt="Ekru saten gelin sabahlığı" loading="lazy">
+          </div>
+          <div class="slide-center">
+            <span class="slide-kicker">GELİN &amp; SABAHLIK SERİSİ</span>
+            <h2><span class="script-top">ipeksi</span>Zarafet</h2>
+            <p>Kuşaklı ekru saten sabahlıklar ve uzun gece elbiseleriyle özel anlara hazırlık.</p>
+            <div class="slide-actions">
+              <a href="#koleksiyon" class="button button-rose" data-category="night" data-scroll-catalog>GECELİKLERİ KEŞFET</a>
+              <button type="button" class="button button-dark-outline" data-product="ivory">Perle Sabahlığı İncele</button>
+            </div>
+          </div>
+          <div class="slide-bg-photo slide-bg-right">
+            <img src="assets/midnight.webp" alt="Uzun siyah saten gecelik" loading="lazy">
+          </div>
+        </article>
+      </div>
+
+      <button type="button" class="slider-arrow slider-prev" id="slider-prev" aria-label="Önceki slayt">
+        <span data-icon="left"></span>
+      </button>
+      <button type="button" class="slider-arrow slider-next" id="slider-next" aria-label="Sonraki slayt">
+        <span data-icon="right"></span>
+      </button>
+
+      <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Slayt seçimi">
+        <button type="button" class="is-active" data-goto="0" aria-label="1. kampanya"></button>
+        <button type="button" data-goto="1" aria-label="2. kampanya"></button>
+        <button type="button" data-goto="2" aria-label="3. kampanya"></button>
+      </div>
+    </section>
+
+    <!-- Trust & Store Perks Strip -->
+    <section class="perks-strip" aria-label="Mağaza avantajları">
+      <div class="wrap-wide perks-grid">
+        <div class="perk-item">
+          <span class="perk-icon" data-icon="lock"></span>
+          <div>
+            <strong>%100 Gizli Paketleme</strong>
+            <span>Dış pakette marka veya içerik bilgisi yer almaz</span>
+          </div>
+        </div>
+        <div class="perk-item">
+          <span class="perk-icon" data-icon="truck"></span>
+          <div>
+            <strong>2.000 TL Üzeri Ücretsiz Kargo</strong>
+            <span>Hafta içi 16:00’ya kadar aynı gün kargo</span>
+          </div>
+        </div>
+        <div class="perk-item">
+          <span class="perk-icon" data-icon="sparkle"></span>
+          <div>
+            <strong>İlk Siparişte %15 İndirim</strong>
+            <span>Sepette <b>LUNE15</b> kodunu hemen dene</span>
+          </div>
+        </div>
+        <div class="perk-item">
+          <span class="perk-icon" data-icon="heart"></span>
+          <div>
+            <strong>Özenli Beden Rehberi</strong>
+            <span>XS’ten XL’a rahat kalıp ve esnek dantel</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wide Visual Collection Showcase -->
+    <section class="collections wrap-wide" id="seriler" aria-labelledby="collections-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">ÖNE ÇIKAN KATEGORİLER</p>
+          <h2 id="collections-title">Koleksiyonu keşfet</h2>
+        </div>
+        <a href="#koleksiyon" class="text-link" data-category="all" data-scroll-catalog>Tüm ürünleri gör <span data-icon="diagonal"></span></a>
+      </div>
+
+      <div class="collection-grid">
+        <button type="button" class="collection-card" data-category="fantasy" data-scroll-catalog>
+          <img src="assets/body.webp" alt="Fantezi Giyim" loading="lazy">
+          <div class="collection-overlay">
+            <span class="collection-pill" data-count-for="fantasy">2 parça</span>
+            <h3>Fantezi Giyim</h3>
+            <p>Dantelli body ve cesur mini silüetler</p>
+          </div>
+        </button>
+
+        <button type="button" class="collection-card" data-category="night" data-scroll-catalog>
+          <img src="assets/ruby.webp" alt="Gecelik ve Sabahlık" loading="lazy">
+          <div class="collection-overlay">
+            <span class="collection-pill" data-count-for="night">4 parça</span>
+            <h3>Gecelik &amp; Sabahlık</h3>
+            <p>Bordo ve siyah akışkan saten serisi</p>
+          </div>
+        </button>
+
+        <button type="button" class="collection-card" data-category="intimates" data-scroll-catalog>
+          <img src="assets/flora.webp" alt="İç Giyim" loading="lazy">
+          <div class="collection-overlay">
+            <span class="collection-pill" data-count-for="intimates">1 parça</span>
+            <h3>İç Giyim &amp; Bralet</h3>
+            <p>Zarif çiçek desenli yumuşak danteller</p>
+          </div>
+        </button>
+
+        <button type="button" class="collection-card" data-color-jump="Ekru" data-scroll-catalog>
+          <img src="assets/ivory.webp" alt="Gelin Seti ve Ekru Saten" loading="lazy">
+          <div class="collection-overlay">
+            <span class="collection-pill">Gelin Seçkisi</span>
+            <h3>Gelin &amp; Ekru</h3>
+            <p>Özel geceler için kuşaklı saten sabahlık</p>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- Main Interactive Product Catalog -->
+    <section class="catalog wrap-wide" id="koleksiyon" aria-labelledby="catalog-title">
+      <div class="catalog-head">
+        <div>
+          <p class="eyebrow">SEÇKİN KATALOG</p>
+          <h2 id="catalog-title">Tüm Koleksiyon</h2>
+        </div>
+        <div class="catalog-controls">
+          <div class="color-filters" role="group" aria-label="Renk filtresi">
+            <button type="button" class="color-pill" data-color="all" aria-pressed="true">Tüm renkler</button>
+            <button type="button" class="color-pill" data-color="Siyah" aria-pressed="false"><i class="swatch swatch-black"></i>Siyah</button>
+            <button type="button" class="color-pill" data-color="Bordo" aria-pressed="false"><i class="swatch swatch-ruby"></i>Bordo</button>
+            <button type="button" class="color-pill" data-color="Ekru" aria-pressed="false"><i class="swatch swatch-ivory"></i>Ekru</button>
+          </div>
+          <label class="sort">
+            <span>Sırala</span>
+            <select id="sort" aria-label="Ürünleri sırala">
+              <option value="featured">Öne çıkanlar</option>
+              <option value="low">En düşük fiyat</option>
+              <option value="high">En yüksek fiyat</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="filters">
+        <div class="chips" aria-label="Ürün kategorileri">
+          <button type="button" data-category="all">Tümü <span class="chip-count" data-count-for="all"></span></button>
+          <button type="button" data-category="intimates">İç Giyim <span class="chip-count" data-count-for="intimates"></span></button>
+          <button type="button" data-category="fantasy">Fantezi Giyim <span class="chip-count" data-count-for="fantasy"></span></button>
+          <button type="button" data-category="night">Gecelik &amp; Sabahlık <span class="chip-count" data-count-for="night"></span></button>
+        </div>
+        <span id="result-count" aria-live="polite"></span>
+      </div>
+
+      <div id="query-bar" class="query-bar" hidden></div>
+      <div class="grid" id="product-grid"></div>
+    </section>
+
+    <!-- Editorial Feature Banner -->
+    <section class="editorial wrap-wide" aria-labelledby="editorial-title">
+      <div class="editorial-image">
+        <img src="assets/midnight.webp" alt="Dantel yakalı uzun siyah saten gecelik" loading="lazy">
+      </div>
+      <div class="editorial-copy">
+        <p class="eyebrow eyebrow-light">GECEYE ÖZEL ATÖLYE</p>
+        <h2 id="editorial-title">Saten ve dantelin<br>en zarif hali</h2>
+        <p>Yumuşak dokulu saten gecelikler, kuşaklı sabahlıklar ve bedeni saran dantel detaylarla her an kendini özel hisset.</p>
+        <div class="editorial-actions">
+          <a href="#koleksiyon" class="button button-white" data-category="night" data-scroll-catalog>Gecelikleri keşfet</a>
+          <button type="button" class="button button-glass" data-product="midnight">Minuit Geceliği İncele</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap-wide footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-main">maison<b>lune</b></span>
+          <span class="brand-sub">saten &amp; fantezi</span>
+        </a>
+        <p>Bu örnek mağazada ürünler, kuponlar ve fiyatlar temsilidir. Sepet ve favorilerin tarayıcında saklanır.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Kategoriler</h3>
+        <a href="#koleksiyon" data-category="all" data-scroll-catalog>Tüm Koleksiyon</a>
+        <a href="#koleksiyon" data-category="intimates" data-scroll-catalog>İç Giyim</a>
+        <a href="#koleksiyon" data-category="fantasy" data-scroll-catalog>Fantezi Giyim</a>
+        <a href="#koleksiyon" data-category="night" data-scroll-catalog>Gecelik &amp; Sabahlık</a>
+      </div>
+      <div class="footer-col">
+        <h3>Hızlı Erişim</h3>
+        <button type="button" class="footer-link" data-open="campaigns">Güncel Kampanyalar</button>
+        <button type="button" class="footer-link" data-open="search">Ürün Ara</button>
+        <button type="button" class="footer-link" data-open="favorites">Favorilerim</button>
+        <button type="button" class="footer-link" data-open="sources">Görsel Kaynakları</button>
+      </div>
+    </div>
+    <div class="wrap-wide footer-bottom">
+      <span>© Maison Lune · Örnek E-Ticaret Vitrini</span>
+      <button type="button" class="text-button" data-open="sources">Görsel kaynakları <span data-icon="diagonal"></span></button>
+    </div>
+  </footer>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog id="mobile-drawer" class="mobile-drawer" aria-labelledby="mobile-drawer-title">
+    <div class="panel-top">
+      <div id="mobile-drawer-title" class="brand brand-compact">
+        <span class="brand-main">maison<b>lune</b></span>
+      </div>
+      <button type="button" class="icon-button" data-close-mobile aria-label="Menüyü kapat"><span data-icon="close"></span></button>
+    </div>
+    <div class="mobile-drawer-body">
+      <form class="search-form mobile-search-form" role="search">
+        <input name="query" type="search" placeholder="Gecelik, body, bordo ara…" aria-label="Ürün ara">
+        <button class="button button-rose" type="submit">Ara</button>
+      </form>
+
+      <div class="mobile-section">
+        <p class="eyebrow">KATEGORİLER</p>
+        <div class="mobile-category-cards" id="mobile-category-cards"></div>
+      </div>
+
+      <div class="mobile-section">
+        <p class="eyebrow">HIZLI GEÇİŞ</p>
+        <div class="mobile-quick-links">
+          <button type="button" data-mobile-color="Bordo">Bordo Seçkisi</button>
+          <button type="button" data-mobile-color="Siyah">Siyah Klasikler</button>
+          <button type="button" data-mobile-color="Ekru">Gelin &amp; Ekru</button>
+          <button type="button" data-mobile-open="campaigns">Kampanyalar (1)</button>
+          <button type="button" data-mobile-open="favorites">Favorilerim</button>
+          <button type="button" data-mobile-open="cart">Sepetim</button>
+        </div>
+      </div>
+
+      <div class="mobile-feature">
+        <img src="assets/body.webp" alt="Éclipse Dantelli Body" loading="lazy">
+        <div>
+          <span>GECEYE DOKUNAN DANTEL</span>
+          <strong>Éclipse Dantelli Body</strong>
+          <button type="button" class="text-button" data-mobile-product="body">Ürünü incele <span data-icon="diagonal"></span></button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Right Side Drawer (Product, Search, Campaigns, Favorites, Cart, Sources) -->
+  <dialog id="panel" aria-labelledby="panel-title">
+    <div class="panel-top">
+      <h2 id="panel-title"></h2>
+      <button type="button" class="icon-button" data-close aria-label="Kapat"><span data-icon="close"></span></button>
+    </div>
+    <div id="panel-content"></div>
+  </dialog>
+
+  <div id="status" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
