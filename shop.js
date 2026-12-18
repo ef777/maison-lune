@@ -152,7 +152,9 @@ const paths = {
   right:'<path d="m9 18 6-6-6-6"/>',
   lock:'<rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V7a4 4 0 1 1 8 0v4"/>',
   truck:'<path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/>',
-  sparkle:'<path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8Z"/>'
+  sparkle:'<path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8Z"/>',
+  home:'<path d="m3 10.5 9-7 9 7"/><path d="M5 9.5V20h14V9.5"/>',
+  grid:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>'
 };
 
 const FREE_SHIPPING_THRESHOLD = 2000;
@@ -233,6 +235,15 @@ function startSlider() {
 }
 heroSlider.addEventListener('mouseenter', () => clearInterval(slideTimer));
 heroSlider.addEventListener('mouseleave', startSlider);
+let touchStartX = 0;
+heroSlider.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].clientX; }, {passive:true});
+heroSlider.addEventListener('touchend', e => {
+  const diff = e.changedTouches[0].clientX - touchStartX;
+  if (Math.abs(diff) > 45) {
+    goToSlide(diff < 0 ? currentSlide + 1 : currentSlide - 1);
+    startSlider();
+  }
+}, {passive:true});
 document.querySelector('#slider-prev').addEventListener('click', () => { goToSlide(currentSlide - 1); startSlider(); });
 document.querySelector('#slider-next').addEventListener('click', () => { goToSlide(currentSlide + 1); startSlider(); });
 dots.forEach(dot => dot.addEventListener('click', () => { goToSlide(Number(dot.dataset.goto)); startSlider(); }));
@@ -429,6 +440,16 @@ function openProductDetail(id) {
       '</div>'+
     '</div>';
 
+  let mobileBar = productModal.querySelector('.pdp-mobile-bar');
+  if (!mobileBar) {
+    mobileBar = document.createElement('div');
+    mobileBar.className = 'pdp-mobile-bar';
+    productModal.appendChild(mobileBar);
+  }
+  mobileBar.innerHTML =
+    '<div class="pdp-mobile-price"><small>Toplam</small><strong>'+money.format(product.price)+'</strong></div>'+
+    '<button type="button" class="button button-rose" data-pdp-sticky-add="'+product.id+'">SEPETE EKLE</button>';
+
   if (!productModal.open) productModal.showModal();
   productModal.scrollTop = 0;
   try { history.replaceState(null, '', '#urun/' + product.id); } catch {}
@@ -522,6 +543,7 @@ function renderCatalog() {
             '<strong class="price">'+money.format(product.price)+'</strong>'+
           '</div>'+
         '</div>'+
+        '<button type="button" class="mobile-card-cta" data-product="'+product.id+'">Beden Seç &amp; İncele</button>'+
       '</div>'+
     '</article>';
   }).join('') || '<p class="empty">Bu filtrelere uygun ürün bulunamadı. Filtreleri temizleyip tekrar deneyebilirsin.</p>';
@@ -536,6 +558,11 @@ function updateHeaderBadges() {
   const favBtn = document.querySelector('[data-open="favorites"]');
   favBtn.innerHTML = icon('heart')+'<span class="badge-count" '+(favorites.length ? '' : 'hidden')+' aria-hidden="true">'+favorites.length+'</span>';
   favBtn.setAttribute('aria-label','Favoriler, '+favorites.length+' ürün');
+
+  const mobCartBadge = document.querySelector('#mobile-tab-cart .tab-badge');
+  if (mobCartBadge) { mobCartBadge.textContent = String(count); mobCartBadge.hidden = !count; }
+  const mobFavBadge = document.querySelector('#mobile-tab-fav .tab-badge');
+  if (mobFavBadge) { mobFavBadge.textContent = String(favorites.length); mobFavBadge.hidden = !favorites.length; }
 }
 
 function addToCart(id, size, openDrawer = true, qty = 1) {
@@ -732,6 +759,13 @@ document.addEventListener('click', event => {
     return;
   }
 
+  if ('pdpStickyAdd' in data) {
+    const form = pdpShell.querySelector('.pdp-form');
+    const size = form ? new FormData(form).get('size') : get(data.pdpStickyAdd)?.sizes[0];
+    addToCart(data.pdpStickyAdd, size, true, pdpQty);
+    return;
+  }
+
   if ('megaTrigger' in data) {
     if (activeMega === data.megaTrigger) closeMega();
     else openMega(data.megaTrigger);
@@ -741,7 +775,7 @@ document.addEventListener('click', event => {
   if ('megaColor' in data) { closeMega(); jumpToCatalog('all', data.megaColor); return; }
   if ('megaProduct' in data) { closeMega(); openProductDetail(data.megaProduct); return; }
 
-  if (control.id === 'mobile-menu-open') {
+  if (control.id === 'mobile-menu-open' || 'openMobile' in data) {
     mobileDrawer.showModal();
     mobileMenuBtn.setAttribute('aria-expanded','true');
     return;

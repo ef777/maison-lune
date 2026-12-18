@@ -2,7 +2,8 @@
 <html lang="tr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e22a5a">
   <meta name="description" content="Maison Lune iç giyim, fantezi giyim, saten gecelik ve gelin seti koleksiyonu.">
   <title>Maison Lune | İç Giyim &amp; Fantezi Koleksiyonu</title>
   <link rel="stylesheet" href="style.css">
@@ -472,5 +473,31 @@
   </dialog>
 
   <div id="status" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Mobile App-Style Bottom Navigation Bar -->
+  <nav class="mobile-tabbar" aria-label="Mobil alt menü">
+    <a href="#top" class="tab-item">
+      <span data-icon="home"></span>
+      <small>Ana Sayfa</small>
+    </a>
+    <button type="button" class="tab-item" data-open-mobile>
+      <span data-icon="grid"></span>
+      <small>Kategoriler</small>
+    </button>
+    <button type="button" class="tab-item" data-open="search">
+      <span data-icon="search"></span>
+      <small>Ara</small>
+    </button>
+    <button type="button" class="tab-item" data-open="favorites" id="mobile-tab-fav">
+      <span data-icon="heart"></span>
+      <small>Favoriler</small>
+      <em class="tab-badge" hidden>0</em>
+    </button>
+    <button type="button" class="tab-item" data-open="cart" id="mobile-tab-cart">
+      <span data-icon="cart"></span>
+      <small>Sepet</small>
+      <em class="tab-badge" hidden>0</em>
+    </button>
+  </nav>
 </body>
 </html>
