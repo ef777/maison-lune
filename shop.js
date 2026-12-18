@@ -452,6 +452,7 @@ function openProductDetail(id) {
 
   if (!productModal.open) productModal.showModal();
   productModal.scrollTop = 0;
+  productModal.focus({preventScroll:true});
   try { history.replaceState(null, '', '#urun/' + product.id); } catch {}
 }
 
