@@ -1,7 +1,7 @@
 ﻿const products = [
   {
     id:'ruby', sku:'ML-RBY-01', name:'Ruby Saten Gecelik', color:'Bordo', category:'night', badge:'Öne çıkan',
-    price:1190, oldPrice:1490, rating:4.9, reviewCount:42, stock:4, position:'36%', sizes:['S','M','L','XL'],
+    price:1190, oldPrice:1490, rating:4.9, reviewCount:42, stock:4, position:'22%', sizes:['S','M','L','XL'],
     description:'Siyah Fransız dantel yakalı, ayarlanabilir ince askılı ve akışkan kesimli bordo saten gecelik. Cilde ipeksi dokunuş sunar.',
     fabric:'%95 İpek Dokulu Saten, %5 Elastan · Yumuşak dantel yaka',
     fitNote:'Manken 174 cm / S beden giymektedir. Tam kalıptır.',
@@ -13,7 +13,7 @@
   },
   {
     id:'body', sku:'ML-ECL-02', name:'Éclipse Dantelli Body', color:'Siyah', category:'fantasy', badge:'Fantezi',
-    price:890, oldPrice:1120, rating:4.8, reviewCount:37, stock:3, position:'40%', sizes:['75','80','85','90'],
+    price:890, oldPrice:1120, rating:4.8, reviewCount:37, stock:3, position:'15%', sizes:['75','80','85','90'],
     description:'Destekli dantel kupları, bele oturan transparan tül paneli ve çıtçıtlı alt kapamasıyla cesur siyah fantezi body.',
     fabric:'%88 Poliamid Fransız Danteli, %12 Elastan · Pamuklu ağ',
     fitNote:'Esnek dantel yapısı sayesinde bedeni zarifçe sarar.',
@@ -25,7 +25,7 @@
   },
   {
     id:'ivory', sku:'ML-PRL-03', name:'Perle Saten Sabahlık', color:'Ekru', category:'night', badge:'Gelin seçkisi',
-    price:1490, oldPrice:1790, rating:5.0, reviewCount:29, stock:5, position:'37%', sizes:['S/M','L/XL'],
+    price:1490, oldPrice:1790, rating:5.0, reviewCount:29, stock:5, position:'12%', sizes:['S/M','L/XL'],
     description:'Geniş dökümlü kolları, çıkarılabilir bel kuşağı ve sedefli ekru parlaklığıyla gelin hazırlıkları ve özel sabahlar için tasarlandı.',
     fabric:'%96 Parlak Saten, %4 Elastan · İç bağcıklı kuşak',
     fitNote:'Rahat ve dökümlü kalıptır, kendi beden aralığınızı seçebilirsiniz.',
@@ -47,7 +47,7 @@
   },
   {
     id:'midnight', sku:'ML-MNT-05', name:'Minuit Uzun Saten Gecelik', color:'Siyah', category:'night', badge:'Yeni',
-    price:1390, oldPrice:1650, rating:4.9, reviewCount:24, stock:4, position:'31%', sizes:['S','M','L','XL'],
+    price:1390, oldPrice:1650, rating:4.9, reviewCount:24, stock:4, position:'12%', sizes:['S','M','L','XL'],
     description:'Zarif dantel yaka işlemeli, sırt dekolteli ve bileğe uzanan dökümlü siyah saten gece elbisesi.',
     fabric:'%95 İpek Dokulu Saten, %5 Elastan',
     fitNote:'Vücut hatlarını nazikçe takip eden akışkan kesim.',
@@ -58,7 +58,7 @@
   },
   {
     id:'hero', sku:'ML-VLR-06', name:'Velours Dantelli Mini Gecelik', color:'Siyah', category:'fantasy', badge:'Çok satan',
-    price:990, oldPrice:1250, rating:4.9, reviewCount:63, stock:2, position:'34%', sizes:['S','M','L'],
+    price:990, oldPrice:1250, rating:4.9, reviewCount:63, stock:2, position:'12%', sizes:['S','M','L'],
     description:'Derin V yakalı, ince askılı ve göğüs altı dantel geçişli siyah mini saten gecelik.',
     fabric:'%92 Mat Saten, %8 Esnek Dantel',
     fitNote:'Mini boy kesim, ayarlanabilir askılar.',
